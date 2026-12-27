@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bagya Dental Clinic — Demo Concept</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Arial,sans-serif;color:#123;background:#f4fbfb;line-height:1.55}
+.demo{background:#fff3cd;color:#664d03;text-align:center;padding:10px;font-weight:700}
+header{position:sticky;top:0;background:#fff;padding:14px 18px;display:flex;justify-content:space-between;align-items:center;box-shadow:0 2px 12px #0001}
+.logo{font-size:22px;font-weight:800;color:#007a87}.call{background:#007a87;color:#fff;padding:10px 14px;border-radius:999px;text-decoration:none;font-weight:700}
+.hero{padding:44px 20px;background:linear-gradient(135deg,#dff7f7,#fff)}.wrap{max-width:980px;margin:auto}
+h1{font-size:clamp(32px,7vw,56px);line-height:1.05;margin:8px 0}.tag{color:#007a87;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}.btn{padding:13px 18px;border-radius:999px;text-decoration:none;font-weight:700}.primary{background:#007a87;color:#fff}.wa{background:#1faa55;color:#fff}.ghost{border:2px solid #007a87;color:#007a87}
+section{padding:34px 20px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}.card{background:#fff;border-radius:18px;padding:18px;box-shadow:0 4px 18px #0001}
+input,select,textarea{width:100%;padding:12px;margin:6px 0 14px;border:1px solid #bcd;border-radius:10px;font:inherit}button{width:100%;padding:14px;border:0;border-radius:999px;background:#007a87;color:#fff;font-weight:800}
+footer{background:#073b42;color:#fff;padding:26px 20px}.small{font-size:14px;opacity:.9}
+</style></head><body>
+<div class="demo">Demo concept — not the official website</div>
+<header><div class="logo">🦷 Bagya Dental Clinic</div><a class="call" href="tel:+919952009391">Call Clinic</a></header>
+<main>
+<div class="hero"><div class="wrap"><div class="tag">Kanchipuram</div><h1>Your smile, our care.</h1>
+<p>Simple dental care information, easy calling, and appointment request — made for mobile users.</p>
+<div class="btns"><a class="btn primary" href="#appointment">Request Appointment</a><a class="btn wa" href="https://wa.me/918807025320?text=Hello%20Bagya%20Dental%20Clinic%2C%20I%20want%20an%20appointment">WhatsApp</a><a class="btn ghost" href="#services">View Services</a></div>
+</div></div>
+<section id="services"><div class="wrap"><h2>Services</h2><div class="grid">
+<div class="card"><h3>General Dentistry</h3><p>Check-up and everyday dental care.</p></div>
+<div class="card"><h3>Root Canal Treatment</h3><p>Call the clinic to confirm treatment suitability.</p></div>
+<div class="card"><h3>Dental Implants</h3><p>Ask the clinic for consultation details.</p></div>
+<div class="card"><h3>Braces & Aligners</h3><p>Smile alignment options to discuss with the dentist.</p></div>
+<div class="card"><h3>Teeth Whitening</h3><p>Cosmetic smile care options.</p></div>
+<div class="card"><h3>Family Dental Care</h3><p>Preventive and family dental care.</p></div>
+</div><p class="small">Generic demo services shown only as design idea. Final website should use only clinic-confirmed details. Phone/address from public listing - verify before use.</p></div></section>
+<section><div class="wrap"><h2>Visit</h2><div class="card"><p><strong>Address:</strong> 29, Hospital Rd, next to Gokul Medicals, Kanchipuram 631502</p>
+<p><strong>Phone:</strong> <a href="tel:+919952009391">+91 99520 09391</a></p><p><strong>Timings:</strong> Call to confirm.</p></div></div></section>
+<section id="appointment"><div class="wrap"><h2>Appointment Request</h2><div class="card">
+<form onsubmit="event.preventDefault();document.getElementById('msg').textContent='Demo only: this form does not send data. Please call or WhatsApp the clinic.'">
+<label>Your name<input required autocomplete="name"></label>
+<label>Phone number<input required type="tel" autocomplete="tel"></label>
+<label>Service<select><option>General check-up</option><option>Root canal</option><option>Implants</option><option>Braces / Aligners</option><option>Teeth whitening</option><option>Other</option></select></label>
+<label>Message<textarea rows="3"></textarea></label>
+<button type="submit">Send Request (Demo)</button><p id="msg" role="status"></p></form></div></div></section>
+</main>
+<footer><div class="wrap"><strong>Bagya Dental Clinic — Demo Concept</strong><p class="small">Demo concept — not the official website. Prepared only to show design idea. No prices, testimonials, or treatment promises are shown.</p></div></footer>
+</body></html>
